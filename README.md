@@ -84,7 +84,7 @@ print(me.motto())
 
 ---
 
-## 📊 GitHub Stats
+<!--## 📊 GitHub Stats
 
 <div align="center">
   <a href="https://github.com/DEVANATHAN-TG">
@@ -95,7 +95,7 @@ print(me.motto())
   </a>
 </div>
 
----
+--->
 
 ## 🔥 Streak Stats
 
